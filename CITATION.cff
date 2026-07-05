@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset or code, please cite it as below."
+type: dataset
+title: "EcoShop Benchmark: Cross-Platform Framework Performance Dataset"
+authors:
+  - family-names: "Gupta"
+    given-names: "Akash"
+    orcid: "https://orcid.org/0009-0007-9794-580X"
+repository-code: "https://github.com/Akash616/EcoShop-Benchmark"
+abstract: "Replication package for comparative performance evaluation of Compose Multiplatform, Kotlin Multiplatform, Flutter, and React Native. Includes source code, raw measurement data (30 iterations × 4 frameworks), UIAutomator automation scripts, and publication-quality figures."
+keywords:
+  - "cross-platform mobile development"
+  - "Kotlin Multiplatform"
+  - "Compose Multiplatform"
+  - "Flutter"
+  - "React Native"
+  - "performance benchmarking"
+  - "energy efficiency"
+license: MIT
+date-released: 2026-07-05
